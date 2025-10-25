@@ -1,5 +1,5 @@
 backend/node_modelues/
-frontend/node_modules/
+frontend/vite-project/node_modules/
 backend/database.db
 backend/.env
-frontend/dist/
+frontend/vite-project/dist/
