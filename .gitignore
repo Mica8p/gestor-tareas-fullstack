@@ -1,0 +1,5 @@
+backend/node_modelues/
+frontend/node_modules/
+backend/database.db
+backend/.env
+frontend/dist/
