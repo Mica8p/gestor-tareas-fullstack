@@ -1,4 +1,4 @@
-backend/node_modelues/
+backend/node_modules/
 frontend/vite-project/node_modules/
 backend/database.db
 backend/.env
